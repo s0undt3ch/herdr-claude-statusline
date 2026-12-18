@@ -1,5 +1,5 @@
 [tools]
-node = "26.15.0"
+node = "26.15.1"
 prek = "0.6.1"
 biome = "2.6.9"
 jactionlint = "v2.7.2"
