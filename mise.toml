@@ -1,6 +1,6 @@
 [tools]
-node = "26.15.0"
-prek = "0.6.1"
+node = "26.15.1"
+prek = "0.6.2"
 biome = "2.6.9"
 jactionlint = "v2.7.2"
 shellcheck = "0.12.0"
